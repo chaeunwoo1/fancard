@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celebrity Fan Club</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+        url("bg.jpg") center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+    }
+    .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid gold;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .profile h1 {
+      font-size: 26px;
+    }
+
+    .profile p {
+      font-size: 14px;
+      color: #ccc;
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+    .section {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+    .info ul {
+      font-size: 14px;
+      color: #ddd;
+      padding-left: 18px;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .testimonial {
+      font-size: 14px;
+      color: #ddd;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .testimonial span {
+      display: block;
+      margin-top: 6px;
+      font-size: 13px;
+      color: gold;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .vip {
+      border: 1px solid gold;
+      box-shadow: 0 0 15px rgba(255,215,0,0.3);
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ddd;
+      line-height: 1.5;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: gold;
+      margin: 10px 0;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: block;
+      margin-top: 15px;
+      padding: 12px;
+      background: gold;
+      color: #000;
+      text-align: center;
+      border-radius: 10px;
+      font-weight: bold;
+      border: none;
+      width: 100%;
+    }
+.badge {
+  display: inline-block;
+  background: gold;
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-left: 6px;
+}
+.limited {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #ffcc00;
+  font-weight: bold;
+}
+.membership {
+  border: 1px solid #00e5ff;
+  box-shadow: 0 0 15px rgba(0,229,255,0.3);
+}
+
+  </style>
+
+  <script>
+    function order(plan) {
+      const name = document.getElementById(plan + "-name").value;
+      const email = document.getElementById(plan + "-email").value;
+
+      if (!name || !email) {
+        alert("Please fill in all fields");
+        return;
+      }
+
+      const message =
+        `Hello, I want to order the ${plan.toUpperCase()} Fan Card.%0A` +
+        `Name: ${name}%0AEmail: ${email}`;
+
+     window.open(
+  "https://t.me/EunwoOClee2025?text=" + encodeURIComponent(message),
+  "_blank"
+);
+
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <div class="profile">
+      <img src="image/cha1.jpg">
+      <h1>Cha Eun Woo</h1>
+      <p>
+        Award-winning artist and global icon,
+        inspiring millions of fans worldwide.
+      </p>
+    </div>
+    <div class="section info">
+      <h2>💳 About the Fan Card</h2>
+      <ul>
+        <li>Official digital fan card for true supporters</li>
+        <li>Access to exclusive celebrity pictures</li>
+        <li>Recognition as a verified fan</li>
+        <li>VIP fans receive premium privileges</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h2>📸 Abulm</h2>
+      <div class="gallery">
+        <img src="image/cha3.jpg">
+        <img src="image/cha4.jpg">
+        <img src="image/cha5.jpg">
+        <img src="image/cha9.jpg">
+        <img src="image/cha7.jpg">
+        <img src="image/cha8.jpg">
+      </div>
+    </div>
+    <div class="section">
+      <h2>💬 What Fans Say</h2>
+
+      <div class="testimonial">
+        “Getting the VIP fan card made me feel closer than ever.
+        The exclusive photos are amazing!”
+        <span>— Sarah M.</span>
+      </div>
+
+      <div class="testimonial">
+        “This is the most legit fan experience I’ve seen.
+        Totally worth it.”
+        <span>— Daniel K.</span>
+      </div>
+
+      <div class="testimonial">
+        “Proud to be a verified fan.
+        The card looks premium!”
+        <span>— Aisha L.</span>
+      </div>
+    </div>
+<div class="card">
+  <h2>🎫 Regular Fan Card</h2>
+  <p>
+    Digital fan card with exclusive photos
+    and official recognition.
+  </p>
+  <ul style="margin-top:12px; font-size:14px; color:#ddd; line-height:1.6;">
+    <li>✔ Official digital fan card</li>
+    <li>✔ Exclusive celebrity photos</li>
+    <li>✔ Fan recognition badge</li>
+  </ul>
+
+  <input id="regular-name" placeholder="Your Name">
+  <input id="regular-email" placeholder="Your Email">
+
+  <button class="btn" onclick="order('regular')">
+    Order Regular Card
+  </button>
+  <p style="font-size:12px; color:#aaa; margin-top:8px;">
+  By ordering, you agree to our Terms & Conditions.
+</p>
+
+</div>
+
+<div class="card membership">
+  <h2>💳 Membership Card</h2>
+
+  <p>
+    Ongoing access for dedicated supporters.
+    Stay connected and receive exclusive updates every month.
+  </p>
+
+  <ul style="margin-top:12px; font-size:14px; color:#ddd; line-height:1.6;">
+    <li>✔ Digital Membership Card</li>
+    <li>✔ Monthly exclusive photo drops</li>
+    <li>✔ Early announcements</li>
+    <li>✔ Members-only Telegram access</li>
+  </ul>
+
+  <input id="membership-name" placeholder="Your Name">
+  <input id="membership-email" placeholder="Your Email">
+
+  <button class="btn" onclick="order('membership')">
+    Join Membership
+  </button>
+
+  <p style="font-size:12px; color:#aaa; margin-top:8px;">
+    By joining, you agree to our Terms & Conditions.
+  </p>
+</div>
+
+<div class="card vip">
+  <h2>
+    ⭐ VIP Fan Card
+    <span class="badge">BEST VALUE</span>
+  </h2>
+
+  <p>
+    Premium fan experience with rare images,
+    VIP recognition, and priority access.
+  </p>
+  <ul style="margin-top:12px; font-size:14px; color:#ddd; line-height:1.6;">
+    <li>✔ VIP digital fan card</li>
+    <li>✔ Rare & unreleased photos</li>
+    <li>✔ Priority fan updates</li>
+    <li>✔ VIP recognition status</li>
+    <li>✔ Special surprises & bonuses</li>
+  </ul>
+
+  <div class="limited">
+    ⏳ Limited VIP slots available
+  </div>
+
+  <input id="vip-name" placeholder="Your Name">
+  <input id="vip-email" placeholder="Your Email">
+
+  <button class="btn" onclick="order('vip')">
+    Order VIP Card
+  </button>
+  <p style="font-size:12px; color:#aaa; margin-top:8px;">
+  By ordering, you agree to our Terms & Conditions.
+</p>
+
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<div class="section">
+  <h2>📜 Terms & Conditions</h2>
+  <p style="font-size:14px; color:#ddd; line-height:1.6;">
+    By purchasing a fan card, you agree to the following terms:
+  </p>
+
+  <ul style="margin-top:10px; font-size:14px; color:#ddd; line-height:1.6;">
+    <li>✔ Fan cards and images are digital products</li>
+    <li>✔ Fan cards are for personal use only</li>
+    <li>✔ Images must not be resold or redistributed</li>
+    <li>✔ VIP benefits may change or be updated</li>
+    <li>✔ Abuse or misuse may result in access removal</li>
+  </ul>
+</div>
+
+</body>
+</html>
